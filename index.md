@@ -21,3 +21,4 @@ I'm on [mastodon](https://tech.lgbt/@pollyglot), if you want to dm me you can as
 [![hexadecimaldinosaur.com](88x31/hexadecimaldinosaur.com.png)](https://hexadecimaldinosaur.com)
 ![this site is miku approved](88x31/miku.gif)
 [![teamakes.games](88x31/teamakes.games.gif)](https://teamakes.games)
+[![selvmaya.com](88x31/selvmaya.com.webp)](https://selvmaya.com)
