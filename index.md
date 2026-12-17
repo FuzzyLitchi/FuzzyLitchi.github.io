@@ -19,6 +19,7 @@ I'm on [mastodon](https://tech.lgbt/@pollyglot), if you want to dm me you can as
 [![blog.polly.computer](88x31/blog.polly.computer.png)](https://blog.polly.computer)
 [![lyra.horse](88x31/lyra.horse.png)](https://lyra.horse)
 [![hexadecimaldinosaur.com](88x31/hexadecimaldinosaur.com.png)](https://hexadecimaldinosaur.com)
+[![transparens.gay](88x31/transparens.gay.png)](https://transparens.gay)
 ![this site is miku approved](88x31/miku.gif)
 [![teamakes.games](88x31/teamakes.games.gif)](https://teamakes.games)
 [![selvmaya.com](88x31/selvmaya.com.webp)](https://selvmaya.com)
